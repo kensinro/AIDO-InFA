@@ -1,0 +1,5 @@
+scenario,s,h,eta,outside,theta,truth_delta,n,m,replicates,aggregate_sign_cert,individual_sign_cert,aggregate_theta_coverage,individual_theta_coverage,zero_disagreement
+1,0.2,0.8,0.05,0,0.77,0.108,2000,400,1000,1000,1000,1000,997,0
+2,0.2,0.8,0.05,0.05,0.77,0.108,2000,400,1000,1000,1000,1000,998,0
+3,0.2,0.8,0.05,0.2,0.77,0.108,2000,400,1000,1000,1000,1000,995,0
+4,0.1,0.9,0.02,0.2,0.884,0.0768,2000,400,1000,1000,1000,1000,1000,0
