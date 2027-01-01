@@ -1,0 +1,5 @@
+scenario,s,h,eta,outside,truth_delta,n,m,replicates,alt_magnitude_cert,alt_delta_coverage,zero_disagreement,original_magnitude_cert,global_cert,aggregate_sign_cert,individual_sign_cert
+1,0.2,0.8,0.05,0,0.108,2000,400,1000,1000,1000,0,511,0,1000,1000
+2,0.2,0.8,0.05,0.05,0.108,2000,400,1000,1000,1000,0,515,0,1000,1000
+3,0.2,0.8,0.05,0.2,0.108,2000,400,1000,1000,1000,0,488,0,1000,1000
+4,0.1,0.9,0.02,0.2,0.0768,2000,400,1000,1000,1000,0,98,0,1000,1000
